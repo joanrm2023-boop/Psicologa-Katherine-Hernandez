@@ -9,11 +9,11 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Katherine Hernández — Psicóloga Clínica",
+  title: "Katherine Hernández · Psicóloga",
   description:
     "Acompañamiento psicológico virtual. Consultas individuales para adultos y adolescentes en Colombia y el exterior.",
   openGraph: {
-    title: "Katherine Hernández — Psicóloga Clínica",
+    title: "Katherine Hernández · Psicóloga",
     description:
       "Acompañamiento psicológico virtual cercano y a tu ritmo. Consultas desde donde estés en Colombia y el exterior.",
     type: "website",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Katherine Hernández — Psicóloga Clínica",
+    title: "Katherine Hernández · Psicóloga",
     description:
       "Acompañamiento psicológico virtual cercano y a tu ritmo. Consultas desde donde estés en Colombia y el exterior.",
   },
